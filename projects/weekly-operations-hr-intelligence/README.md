@@ -1,64 +1,68 @@
-METEUR GROUP — Recruitment Automation Assistant
+METEUR GROUP — Weekly Operations & HR Intelligence System
 
 Project Overview
 
-An AI-powered recruitment workflow built with n8n to streamline candidate application processing, assess candidate suitability, organise recruitment records, and support recruitment-team communication.
+An AI-powered operations and HR reporting system built with n8n. It consolidates business records, analyses operational performance, identifies important exceptions, and prepares structured weekly management reports.
 
 Business Problem
 
-Recruitment teams often spend significant time reviewing applications, organising candidate information, tracking application stages, and preparing follow-ups.
+Business managers often receive operational information from different sources, making it difficult to monitor task completion, attendance, leave requests, and outstanding issues in one place.
 
-This project demonstrates how workflow automation and AI can support these activities through a structured recruitment process.
+This project demonstrates how workflow automation and AI can turn scattered operational records into a structured management report.
 
 Workflow Architecture
 
-1. Application Intake: Receives candidate information through an n8n webhook.
-2. Data Processing: Organises candidate details, including name, email, role, experience, and technical skills.
-3. AI Assessment: Evaluates candidate information and generates a suitability score with an assessment category.
-4. Candidate Records: Stores and manages application information in Google Sheets.
-5. Recruitment Tracking: Tracks application stages and follow-up status.
-6. Team Notifications: Sends recruitment updates through Slack.
-7. Follow-up Preparation: Supports the preparation of candidate communications.
+1. Scheduled Execution: Initiates the weekly reporting workflow.
+2. Data Collection: Retrieves task, attendance, and leave-request records from Google Sheets.
+3. Data Processing: Validates records, checks for duplicates, and calculates operational summaries.
+4. AI Analysis: Uses an AI Agent to interpret the processed information.
+5. Structured Reporting: Generates a headline, highlights, risks, recommended actions, and an overall status.
+6. Human Approval: Allows the report to be reviewed before distribution.
+7. Report Distribution: Sends the approved report through Gmail and operational notifications through Slack.
 
 Technical Stack
 
 - n8n — Workflow orchestration
-- Webhooks — Application intake
-- AI Agents — Candidate assessment
-- Google Sheets — Candidate database
-- Slack — Recruitment notifications
+- Google Sheets — Operational database
+- AI Agents — Management report analysis
+- Structured Output Parser — Consistent AI response formatting
+- Gmail — Report distribution
+- Slack — Team notifications
 - JSON — Structured data processing
-- HTTP and API integrations — Workflow connectivity
 
-Example Assessment
+Sample Reporting Results
 
-Field| Example
-Candidate| John Doe
-Position| Frontend Developer
-Experience| 3 years
-Skills| React, JavaScript
-AI Fit Score| 68
-Assessment| Moderate Fit
-Application Stage| Applied
+Reporting period: 14–18 December 2026
 
-The workflow uses a configurable suitability threshold to support recruitment decisions. AI assessments are intended to assist human reviewers, not replace final hiring decisions.
+Metric| Result
+Total tasks| 4
+Completed tasks| 2
+Overdue tasks| 2
+Attendance records| 25
+Present| 17
+Absent| 3
+Late| 5
+Leave requests| 5
+Approved leave| 2
+Pending leave| 3
+Overall report status| At risk
+
+The workflow's data-quality audit also identified duplicate records during testing, including 125 duplicate attendance rows and 745 duplicate leave rows.
 
 Key Capabilities Demonstrated
 
-- Webhook-based application intake
-- AI-assisted candidate evaluation
-- Structured candidate data processing
-- Google Sheets integration
-- Recruitment-stage tracking
-- Automated Slack notifications
-- Follow-up preparation
-- Workflow troubleshooting and data matching
+- Multi-source Google Sheets integration
+- Automated weekly reporting
+- Data validation and duplicate detection
+- Operational performance calculations
+- AI-powered analysis and recommendations
+- Structured AI output
+- Human-in-the-loop approval
+- Gmail and Slack integration
 
-Reliability Considerations
+Reliability and Human Oversight
 
-The workflow was tested with sample candidate information. During development, candidate ID matching and spreadsheet data consistency required troubleshooting, including whitespace-related lookup issues.
-
-These checks helped improve the reliability of candidate record retrieval and tracking.
+The workflow includes data-quality checks and a human approval stage before the report is distributed. AI-generated findings are therefore reviewable before they reach management.
 
 Project Positioning
 
@@ -69,4 +73,5 @@ METEUR GROUP
 Driving Progress. Creating Impact.
 
 Developed by Habeebullah Abolaji
+
 Senior AI Automation Specialist | AI Agents & Workflow Engineering
