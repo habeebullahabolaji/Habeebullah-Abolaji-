@@ -1,0 +1,84 @@
+Habeebullah Abolaji
+
+Senior AI Automation Specialist | AI Agents & Workflow Engineering
+
+I design and build practical automation systems that connect business tools, streamline repetitive operations, and help teams manage information more efficiently.
+
+My work focuses on workflow engineering, AI-assisted business processes, API integrations, and reliable automations using n8n, webhooks, Google Workspace, messaging platforms, and modern AI models.
+
+"LinkedIn" (https://www.linkedin.com/in/habeebullah-abolaji-360391450/) · "Portfolio" (https://id-preview--c0e37d31-b0a8-4e4d-bbf1-0eea3d92d286.lovable.app) · "Email" (mailto:Habeebullahabolaji24434@gmail.com)
+
+---
+
+What I Build
+
+- Workflow automation: Multi-step workflows that move data and trigger actions across business applications.
+- AI-powered processes: AI agents and structured AI outputs for practical business tasks.
+- Business integrations: Webhooks, HTTP requests, REST APIs, JSON, and connected applications.
+- Operations automation: Reporting, data validation, recruitment workflows, notifications, and follow-ups.
+- Communication workflows: Automated email and messaging processes involving Gmail, WhatsApp, and Telegram.
+
+Technical Toolkit
+
+Area| Tools and technologies
+Workflow automation| n8n, Zapier
+AI and agents| ChatGPT, Claude, Gemini, AI agents, prompt engineering
+Integration| REST APIs, HTTP requests, webhooks, JSON
+Business applications| Google Sheets, Gmail, Google Calendar, Slack
+Messaging| WhatsApp, Telegram
+Development foundations| JavaScript, data transformation, workflow logic
+
+Featured Projects
+
+1. METEUR GROUP — Weekly Operations & HR Intelligence System
+
+An n8n-based reporting workflow designed to consolidate operational information from Google Sheets and turn it into a structured management report.
+
+- Processes task, attendance, and leave-request data.
+- Validates records and checks for duplicate entries.
+- Calculates operational summaries and identifies issues requiring attention.
+- Uses an AI agent and structured output to prepare report headlines, highlights, risks, and recommended actions.
+- Includes a human-review checkpoint before report distribution.
+- Sends approved reports through Gmail and operational notifications through Slack.
+
+Demonstrated project result: In the final sample reporting period, the workflow processed 4 task records, 25 attendance records, and 5 leave requests. Its duplicate audit identified 125 duplicate attendance rows and 745 duplicate leave rows for removal. The generated report flagged the overall status as At risk.
+
+2. METEUR GROUP — Recruitment Automation Assistant
+
+A recruitment workflow that receives candidate applications through a webhook and supports structured candidate assessment and tracking.
+
+- Captures application details through a webhook.
+- Evaluates candidate information using an AI-assisted scoring process.
+- Records candidate data and application stages in Google Sheets.
+- Supports follow-up preparation and team notifications.
+- Applies a defined suitability threshold and supports review of candidate records.
+
+3. Business Feedback & Communication Automation
+
+A practical workflow for collecting customer feedback and triggering follow-up communication.
+
+- Captures submitted feedback through a form.
+- Stores responses in Google Sheets.
+- Triggers email communication through Gmail.
+- Connects data capture with a repeatable follow-up process.
+
+How I Approach Automation
+
+I aim to build workflows that are understandable, maintainable, and useful in real business operations. That means considering data quality, error handling, clear workflow stages, meaningful notifications, and human approval where decisions should not be fully automated.
+
+Currently Exploring
+
+- Voice-enabled automation and conversational workflows.
+- More advanced AI-agent integrations.
+- Expanding automation solutions across business operations.
+
+Connect
+
+I'm open to remote opportunities, project collaborations, and conversations with teams looking to improve their workflows through automation.
+
+- LinkedIn: https://www.linkedin.com/in/habeebullah-abolaji-360391450/
+- Email: Habeebullahabolaji24434@gmail.com
+
+---
+
+Building practical systems. Connecting tools. Improving workflows. 
